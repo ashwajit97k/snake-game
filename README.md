@@ -22,4 +22,4 @@ I made this project as a hands-on practice exercise to revise core JavaScript co
 1. Download or clone this repository.
 2. Open `index.html` in any web browser.
 
-Made with ❤️ by **Ashwajit**
+ 
